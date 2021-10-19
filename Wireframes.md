@@ -1,4 +1,3 @@
-# Wireframes
 ## The splash page
 ![Splash Page Wireframe](https://i.ibb.co/C23Rw0H/Splash-Page-Wireframe.png)
 ## The main app page
